@@ -1,7 +1,7 @@
 import {useState,FormEvent} from 'react';
 // SHA-256 of the password. Generate yours: echo -n "yourpass" | sha256sum
 // NOTE: a client-side gate is obscurity, not real security.
-const PASSWORD_HASH='d9b245003c9e2d27b1da8738c3d919570f326a5d625efc89556eaf724ed9c6ff';
+const PASSWORD_HASH='f4f263e439cf40925e6a412387a9472a6773c2580212a4fb50d224d3a817de17';
 async function sha(s:string){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}
 export default function Gate({onUnlock}:{onUnlock:()=>void}){
   const [pw,setPw]=useState('');const [err,setErr]=useState('');
