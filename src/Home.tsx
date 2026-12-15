@@ -19,7 +19,7 @@ export default function Home(){
   return <main className="min-h-screen bg-gray-50 py-10 px-4"><form onSubmit={submit} noValidate className="max-w-xl mx-auto bg-white rounded-xl shadow p-6 sm:p-8 space-y-5">
     <div><h1 className="text-2xl font-semibold text-gray-800">University quick Survey</h1><p className="text-gray-500 text-sm">A short questionnaire about university life. Takes about two minutes.</p></div>
     <label className="block text-sm font-medium text-gray-700">Full name<input className={inp} value={f.name} onChange={e=>setF({...f,name:e.target.value})}/><Err k="name"/></label>
-    <label className="block text-sm font-medium text-gray-700">Age group<select className={inp} value={f.age} onChange={e=>setF({...f,age:e.target.value})}><option value="">Select…</option>{AGES.map(a=><option key={a}>{a}</option>)}</select><Err k="age"/></label>
+    <label className="block text-sm font-medium text-gray-700">Field of study<select className={inp} value={f.age} onChange={e=>setF({...f,age:e.target.value})}><option value="">Select…</option>{AGES.map(a=><option key={a}>{a}</option>)}</select><Err k="age"/></label>
     <div className="grid sm:grid-cols-2 gap-4">
       <label className="block text-sm font-medium text-gray-700">City<input className={inp} value={f.city} onChange={e=>setF({...f,city:e.target.value})}/><Err k="city"/></label>
       <label className="block text-sm font-medium text-gray-700">University Name<input className={inp} value={f.job} onChange={e=>setF({...f,job:e.target.value})}/></label></div>
